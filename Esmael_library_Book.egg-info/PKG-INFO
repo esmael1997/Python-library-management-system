@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: Esmael_library_Book
+Version: 0.1
+Summary: a sample admin system library
+Author: Esmael_Hoosini
+Author-email: esmaelhooseiny1997@yahoo.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: summary
